@@ -1,6 +1,6 @@
-## Troubleshooting
+### Virtual Environment
 
-It's usually easiest to run sdorfehs under a virtual X11 screen to retain control over your normal environment and see stdout/stderr output.
+It can be helpful to run sdorfehs under a virtual X11 screen to retain control over your normal development environment and see stdout/stderr output from your compiled `sdorfehs` binary.
 
 Using Xephyr can help create a new virtual screen.
 This script also sets a different `escape` sequence of `C-b` to avoid clashing with the normal default.
