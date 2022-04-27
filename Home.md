@@ -1,7 +1,7 @@
 ### Guides
 
 - [Troubleshooting](Troubleshooting)
-- [Tips and Tricks](Tips)
+- [Tips and Tricks](Tips-and-Tricks)
 
 ### Extras
  
