@@ -1,4 +1,4 @@
 ## sdorfehs
 
-- [Troubleshooting](troubleshooting)
-- [Stickers](merch)
+- [Troubleshooting](Troubleshooting)
+- [Stickers](Merchandise)
