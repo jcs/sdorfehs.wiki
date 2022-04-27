@@ -9,4 +9,4 @@
 
 ### External Resources
 
-- [Screenshots](https://deskto.ps/a/wm/sdorfehs)
+- [sdorfehs screenshots on deskto.ps](https://deskto.ps/a/wm/sdorfehs)
