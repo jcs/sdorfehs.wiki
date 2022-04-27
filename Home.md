@@ -10,3 +10,7 @@
 ### External Resources
 
 - [sdorfehs screenshots on deskto.ps](https://deskto.ps/a/wm/sdorfehs)
+
+### 3rd Party Bar Scripts
+
+- [`sdorfehs-bar` by jcs](https://github.com/jcs/sdorfehs-bar)
