@@ -14,3 +14,11 @@
 ### 3rd Party Bar Scripts
 
 - [`sdorfehs-bar` by jcs](https://github.com/jcs/sdorfehs-bar)
+- [`sdorfehs-bar.pl` by trapd00r](https://github.com/trapd00r/sdorfehs-config)
+
+### 3rd Party Tools
+
+- [`sdorfehsctrl` by trapd00r](https://github.com/trapd00r/sdorfehsctrl) - A repl shell for sdorfehs with tabcompletion for commands and settings
+
+
+
