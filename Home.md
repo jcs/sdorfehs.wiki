@@ -1,4 +1,5 @@
 ## sdorfehs
 
 - [Troubleshooting](Troubleshooting)
-- [Stickers](Merchandise)
+- [Tips and Tricks](Tips)
+- [Merchandise](Merchandise)
