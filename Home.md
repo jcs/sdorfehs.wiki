@@ -19,6 +19,7 @@
 ### 3rd Party Tools
 
 - [`sdorfehsctrl` by trapd00r](https://github.com/trapd00r/sdorfehsctrl) - A repl shell for sdorfehs with tabcompletion for commands and settings
+- [`autovscreen` by pinoinha](https://codeberg.org/pinoinha/autovscreen) - A simple script to automatically assign windows to vscreens based on window class
 
 
 
